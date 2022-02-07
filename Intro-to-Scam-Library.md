@@ -7,4 +7,4 @@ This is meant to act as digital resource center to document all things about sca
 I started annadelveyfoundation.org on Tumblr in 2018, after the Jessica Pressler's article about "Anna Delvey" for New York Magazine went viral. I started collecting news articles about the con and created an archive. I know it sounds obsessive, but it turns out I'm not the only one fascinated by confidence scams. The website reached 10k new visitors in its first year.
 
 
-Now I'm ready for new challenge. Why not create an online library all about scams?
+Now I'm ready for an ambitious new challenge. Why not create an online library all about scams?
